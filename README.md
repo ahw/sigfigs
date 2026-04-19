@@ -7,13 +7,13 @@ A modern mental math game built with React, TypeScript, Tailwind CSS, and TanSta
 1. Install dependencies:
 
    ```
-   npm install
+   pnpm install
    ```
 
 2. Run the development server:
 
    ```
-   npm run dev
+   pnpm run dev
    ```
 
 3. Open http://localhost:5173 in your browser.
